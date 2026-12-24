@@ -2,7 +2,7 @@
   "name": "openclaw-altare",
   "version": "1.0.0",
   "scripts": {
-    "start": "npx openclaw gateway --allow-unconfigured --port ${PORT:-18789}"
+    "start": "npx openclaw gateway --allow-unconfigured --port ${PORT:-18789} --token w0apD4awibHLpUY0SB6kFxNs2mcnoNiCd9uwvyg0k"
   },
   "dependencies": {
     "openclaw": "latest"
